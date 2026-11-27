@@ -1,7 +1,6 @@
 import csv
 import os
 from classdefinitions import UsageRecord, Dataset
-#dictionary made with the help of chatgpt to fix errors i couldnt figure out
 # Global dictionary that stores everything
 data = {}
 
